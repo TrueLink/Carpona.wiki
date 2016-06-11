@@ -22,7 +22,7 @@
 ## Сценарии
 	- Десктоп
 		- как IDE (programming)
-		- Как Airtable с легким уклоном в GIS (sashman)
+		- Как [Airtable с легким уклоном в GIS](GIS features) (sashman)
 		- Как team task manager / wiki (необходимо для бутстрапа)
 	- Мобильник
 		- Рекордер фактов
