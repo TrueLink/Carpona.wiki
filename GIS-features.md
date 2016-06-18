@@ -4,12 +4,12 @@ Sparse hierarchical knowledge base
  *   typed? facts
  *   typed? relations between facts (facts, too)
 - scripting: mutator/inference
-*   pull data from periodically updateable public source with diff/mark deleted
-*   notifies (before/when license expires etc)
+ *   pull data from periodically updateable public source with diff/mark deleted
+ *   notifies (before/when license expires etc)
 - distributed storage for FT/HA
 - views and sync relationships
-*   one-way machine readable exports/reports (txt, xml, csv etc)
-*   two-way formalized IO (over WebDAV or local files)
+ *   one-way machine readable exports/reports (txt, xml, csv etc)
+ *   two-way formalized IO (over WebDAV or local files)
 - users, groups
 - data security
  -  ACL
