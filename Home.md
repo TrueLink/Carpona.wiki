@@ -1,4 +1,4 @@
-Carpona Knowledge IDE · design documents
+Carpona Knowledge Assistant · design documents
 
 - [Requirements](Requirements)
 - [Implementation Notes](Cutting Corners)
