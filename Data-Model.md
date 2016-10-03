@@ -1,5 +1,7 @@
 Hypergraph of linked facts with data and metadata
 
+## Fact Structure
+
 - User
  - tenant owning things that are happening, resource root
  - logical context owner
@@ -36,13 +38,13 @@ Hypergraph of linked facts with data and metadata
  - may overlap with Event Locator, all other data.
  - derivations are same as event locator data
 
-# Object Identification and Canonicalization
+## Object Identification and Canonicalization
  - Objects are identified by "nominal_id:query" where nominal id must be GUID of provider, query may also be ID or it may be filter by event locator
  - Logical context and/or providers give canonicalization relations between providers and/or individual objects. Sync flow and inference flow should 
  - IDs must not be concatenated into "paths" because same object may totally legally exist at multiple providers.
  - Canonicalization relations are tx-scoped by logical context, and if possible locator-scoped (note the recursion here...)
 
-# Sync Model
+## Sync Model
 We totally need to support both state-based and event-based sync, even given the complications that necessarily arise. 
 
 State-based sync happens ONLY between managed + unmanaged objects, syncing unmanaged + unmanaged is undecidable.
