@@ -1,4 +1,6 @@
-Hypergraph of linked facts with data and metadata
+Hypergraph of linked facts (observations? events?) with data and metadata
+
+TODO: need better words for fact, provider, etc. need terminology
 
 ## Fact Structure
 
