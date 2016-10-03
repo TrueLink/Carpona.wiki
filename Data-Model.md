@@ -1,4 +1,3 @@
-# Data Model
 Hypergraph of linked facts with data and metadata
 
 - User
