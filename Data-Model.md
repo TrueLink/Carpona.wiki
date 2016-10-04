@@ -31,7 +31,7 @@ TODO: need better words for fact, provider, etc. need terminology
  - target context eg criteria of what data we choose to use/disclose, permissions belong here
  - logical_viewpoint eg the task that we're currently solving, or just session (timeline + state)
 
-- Event Locator
+- Fact / Event Locator
  - physical time, relative to universe, stuff like GPS coordinates also belongs here
  - not strictly mandatory but really useful.
  - derivations are logical-context dependent
